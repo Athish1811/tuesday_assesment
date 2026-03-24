@@ -1,0 +1,46 @@
+Question 1
+You are given the following student data:
+
+export const students = [
+  { name: "Aarav", marks: [78, 82, 69] },
+  { name: "Diya", marks: [45, 50, 48] },
+  { name: "Kiran", marks: [88, 91, 85] },
+  { name: "Meera", marks: [60, 64, 58] }
+];
+Store this data in a separate file
+Import it into another file and write your logic there
+Create a program that:
+
+Processes the student data to calculate average marks
+Displays a new list with student names and their averages
+Identifies students who have passed based on their average
+Prints the name of the first student separately
+
+
+Question 2
+Create a function that returns student data after a delay of 1000 ms.
+
+Handle both success and failure cases
+Display a success message when data is received
+Display an error message if something goes wrong
+
+
+Question 3
+Simulate an order process with the following steps:
+Order is placed after 1000 ms
+
+Payment is completed after 1500 ms
+Ensure that:
+
+The steps execute in the correct sequence
+The output appears in the correct order
+
+
+Question 4
+Given the list:
+
+const numbers = [12, 25, 7, 30, 18, 45];Write a program to:
+
+Create a new list where each number is increased by 5
+Extract numbers that are greater than 20
+Find the total sum of all numbers
